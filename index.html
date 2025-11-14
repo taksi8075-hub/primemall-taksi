@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primemall Taksi Durağı</title>
+
+    <!-- SEO Meta Etiketleri -->
+    <meta name="description" content="Primemall Taksi Durağı - 7/24 güvenilir taksi hizmeti, şehir içi ulaşım ve havalimanı transferi.">
+    <meta name="keywords" content="İskenderun taksi, Primemall Taksi, Hatay taksi, taksi çağır, havalimanı transferi">
+    <meta name="author" content="Primemall Taksi Durağı">
+    <meta name="robots" content="index, follow">
+
+    <!-- FontAwesome İkonları -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Local Business Schema (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "Primemall Taksi Durağı",
+      "image": "https://images.unsplash.com/photo-1564866657314-4baf5b25d564?fit=crop&w=1600&q=80",
+      "telephone": "+905333024612",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "İskenderun",
+        "addressLocality": "İskenderun",
+        "addressRegion": "Hatay",
+        "postalCode": "31200",
+        "addressCountry": "TR"
+      },
+      "url": "https://www.example.com",
+      "openingHours": "Mo,Tu,We,Th,Fr,Sa,Su 00:00-23:59"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Primemall Taksi Durağı</h1>
+        <p>Hızlı ve güvenilir taksi hizmeti</p>
+        <a href="tel:+905333024612" class="btn">Bizi Ara</a>
+        <a href="https://wa.me/905333024612" target="_blank" class="btn">WhatsApp'tan Mesaj Gönder</a>
+    </header>
+
+    <nav>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="#form">Taksi Çağır</a>
+        <a href="#harita">Lokasyon</a>
+    </nav>
+
+    <section id="hizmetler">
+        <h2>Hizmetlerimiz</h2>
+        <ul>
+            <li><i class="fas fa-clock"></i><br>7/24 Taksi Hizmeti</li>
+            <li><i class="fas fa-plane"></i><br>Havalimanı Transferi</li>
+            <li><i class="fas fa-city"></i><br>Şehir İçi Ulaşım</li>
+            <li><i class="fas fa-mobile-alt"></i><br>Online Taksi Çağırma</li>
+        </ul>
+    </section>
+
+    <section id="iletisim">
+        <h2>İletişim</h2>
+        <p>Adres: Hatay, İskenderun</p>
+        <p>Telefon: <a href="tel:+905333024612">0533 302 46 12</a></p>
+        <p>WhatsApp: <a href="https://wa.me/905333024612" target="_blank">Mesaj Gönder</a></p>
+    </section>
+
+    <section id="form">
+        <h2>Taksi Çağırma Formu</h2>
+        <form id="taksiForm">
+            <input type="text" id="isim" placeholder="Adınız" required>
+            <input type="tel" id="telefon" placeholder="Telefon Numaranız" required>
+            <textarea id="adres" rows="3" placeholder="Alınacak adres" required></textarea>
+            <button type="submit">Çağır</button>
+        </form>
+    </section>
+
+    <section id="harita">
+        <h2>Lokasyonumuz</h2>
+        <div id="map">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.123456789!2d36.585!3d36.586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1524abcd1234567%3A0x123456789abcdef!2sİskenderun%2C%20Hatay!5e0!3m2!1str!2str!4v1699999999999!5m2!1str!2str"
+                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Primemall Taksi Durağı
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
